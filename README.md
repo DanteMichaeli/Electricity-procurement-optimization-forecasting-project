@@ -1,0 +1,1 @@
+Aalto applied mathematics course project: fit a time-series model to electricity price data, then based on the forecasting model optimize a procurement plan by solving a MILP. Collaboration with Jill Laurén
